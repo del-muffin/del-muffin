@@ -1,1 +1,13 @@
-AGAiN WIP SRRY
+<p align="center">
+<img widt="700" height="46" alt="Tumblr_l_453992979166289" src="https://github.com/user-attachments/assets/85cb2d66-b029-4cc1-ba22-260a1de77cd7" />
+
+<p align="center">
+꒰১ <img widt="400" height="293" alt="tumblr_0ed6cb44c6b8878cfd69a250c3a6247b_5081bcba_400" src="https://github.com/user-attachments/assets/099e2e6b-33c4-4bae-b8ed-44d760b5f84f" /> ໒꒱
+<img widt="700" height="46" alt="Tumblr_l_441513706411546" src="https://github.com/user-attachments/assets/d1949c16-5798-4a17-b00b-4363f8cd63be" />
+
+<p align="right"> <img widt="128" height="128" alt="tumblr_6d26ade75cca285f5a50cce66d7abf46_c9067f99_1280" src="https://github.com/user-attachments/assets/25bbc1ff-2b22-4057-807b-5889efdb5eef" />ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img widt="109" height="94" alt="Без названия32_20261126192414" src="https://github.com/user-attachments/assets/9d7f7570-ddd3-4ce8-9f7c-28ae4697b33e" />
+
+
+    
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ꒰ა [strawpage !](https://delmuffin22.straw.page) :: [steam !](https://steamcommunity.com/id/del_muuuuffiin/) ໒꒱
+
