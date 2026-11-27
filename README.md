@@ -9,5 +9,5 @@
 
 
     
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ꒰ა [strawpage !](https://delmuffin22.straw.page) :: [steam !](https://steamcommunity.com/id/del_muuuuffiin/) ໒꒱
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ꒰ა [strawpage !](https://delmuffin22.straw.page) :: [steam !](https://steamcommunity.com/id/del_muuuuffiin/) :: [ata](https://delmuffin22.atabook.org/) ໒꒱
 
