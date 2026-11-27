@@ -9,7 +9,7 @@
 
 
     
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ꒰ა [strawpage !](https://d3lmuff1n.straw.page) :: [steam !](https://steamcommunity.com/id/del_muuuuffiin/) :: [ata](https://delmuffin22.atabook.org/) ໒꒱
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ꒰ა [strawpage !](https://d3lmuff1n.straw.page) :: [steam !](https://steamcommunity.com/id/del_muuuuffiin/) :: [ata](https://delmuffin22.atabook.org/) ໒꒱
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
